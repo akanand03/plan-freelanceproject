@@ -2,7 +2,7 @@
 
 An AI powered construction intelligence platform built as a freelance project for a Dubai based construction company.
 
-## Features
+## 🚀 Features
 
 - AI Executive Dashboard
 - Multi Agent Workflow
@@ -12,7 +12,7 @@ An AI powered construction intelligence platform built as a freelance project fo
 - Project Scheduling
 - Proposal Generation
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Next.js
 - React
@@ -21,14 +21,16 @@ An AI powered construction intelligence platform built as a freelance project fo
 - Framer Motion
 - Shadcn UI
 
-## Status
+## 🚧 Status
 
-🚧 MVP under active development.
+MVP under active development.
 
-## Preview
+---
 
+## 👨‍💻 Author
 
+**Akshit Anand**
 
-## Author
+Data Scientist | AI Engineer | Product Builder
 
-Akshit Anand
+GitHub: https://github.com/akanand03
